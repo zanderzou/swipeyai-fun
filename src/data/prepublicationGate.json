@@ -388,6 +388,122 @@
       ],
       "observations": [],
       "certificateDigest": "966666ac3d98c73bf4e3f09eaece1b1710f40aa90943cb843cca04b117bbd06f"
+    },
+    "swipey-platform-creator-custom-community-origin": {
+      "schemaVersion": 1,
+      "domain": "swipeyai.fun",
+      "slug": "swipey-platform-creator-custom-community-origin",
+      "order": 9,
+      "releaseAt": "2026-12-10T16:20:12.000Z",
+      "activationAt": "2026-12-10T16:20:12.000Z",
+      "contentSha256": "932f92e65a03e48861814850372749e9936ee7f5acb977a7372ca3beebb934ee",
+      "skill": {
+        "name": "write-tested-seo",
+        "version": "1.5"
+      },
+      "reviewStandard": "portfolio-basic-quality-20261027",
+      "status": "validated",
+      "reviewedAt": "2026-11-26T11:49:18.483Z",
+      "factsCheckedAt": "2026-11-26T11:49:18.483Z",
+      "editorialReview": {
+        "readable": true,
+        "useful": true,
+        "factual": true,
+        "experienceClaims": "none",
+        "note": "Relevant primary documents and explicitly illustrative examples. No product operation, performance or actual print test is claimed."
+      },
+      "officialSources": [
+        {
+          "name": "Swipey Help: companion origins and access types",
+          "url": "https://swipey.ai/faq/ai-features/platform-models-vs-verified-creator-models-vs-custom-ai",
+          "note": "Read current Platform, Verified Creator, Custom and Community distinctions, Premium versus creator Fan Club scope. Some platform live-video experiences are separate; no blanket human-live or always-AI interaction claim, no purchase recommendation.",
+          "observedOn": "2026-11-26",
+          "webRecord": "turn1163view0",
+          "checkedAt": "2026-11-26T11:49:18.483Z",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261126-two-blogs/swipey-platform-creator-custom-community-origin.json",
+              "sha256": "9d23c72fd1bb62a7db7fa6d4284105317297a5082ba71950ee31a86667c926b2"
+            }
+          ]
+        },
+        {
+          "name": "Swipey Help: creator AI personas",
+          "url": "https://swipey.ai/faq/for-creators/how-does-my-ai-persona-work",
+          "note": "Read AI persona as a digital representation that can interact while creator offline. Marketing income/24-7 availability/relationship guarantees not adopted. Artwork depicts original fictional adults, no real verified creator.",
+          "observedOn": "2026-11-26",
+          "webRecord": "turn1163view1",
+          "checkedAt": "2026-11-26T11:49:18.483Z",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261126-two-blogs/swipey-platform-creator-custom-community-origin.json",
+              "sha256": "9d23c72fd1bb62a7db7fa6d4284105317297a5082ba71950ee31a86667c926b2"
+            }
+          ]
+        }
+      ],
+      "observations": [],
+      "certificateDigest": "85807ab0ef7724cfcf0e6a45ba640b639428a428d122b9c2c6936dcc2af8348c"
+    },
+    "swipey-feed-muted-or-video-has-no-audio": {
+      "schemaVersion": 1,
+      "domain": "swipeyai.fun",
+      "slug": "swipey-feed-muted-or-video-has-no-audio",
+      "order": 10,
+      "releaseAt": "2026-12-17T16:20:12.000Z",
+      "activationAt": "2026-12-17T16:20:12.000Z",
+      "contentSha256": "a3df10508588bea72ecd2ffcd182f15faa462a75ab2c57c930e6c63fdb1e8524",
+      "skill": {
+        "name": "write-tested-seo",
+        "version": "1.5"
+      },
+      "reviewStandard": "portfolio-basic-quality-20261027",
+      "status": "validated",
+      "reviewedAt": "2026-11-26T11:49:18.483Z",
+      "factsCheckedAt": "2026-11-26T11:49:18.483Z",
+      "editorialReview": {
+        "readable": true,
+        "useful": true,
+        "factual": true,
+        "experienceClaims": "none",
+        "note": "Relevant primary documents and explicitly illustrative examples. No product operation, performance or actual print test is claimed."
+      },
+      "officialSources": [
+        {
+          "name": "Swipey Help: feed sound controls",
+          "url": "https://swipey.ai/faq/ai-features/how-do-i-turn-sound-on-or-off-in-the-feed",
+          "note": "Read currently updated four days ago: per-feed-card mute, device silent-mode check, older videos may have no audio.",
+          "observedOn": "2026-11-26",
+          "webRecord": "turn1163view2",
+          "checkedAt": "2026-11-26T11:49:18.483Z",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261126-two-blogs/swipey-feed-muted-or-video-has-no-audio.json",
+              "sha256": "8bd1b0edc633ec1d7691c5fd50221a3b4eb1e70013e367963623c41156ccee4f"
+            }
+          ]
+        },
+        {
+          "name": "Swipey Help: video sound rollout",
+          "url": "https://swipey.ai/faq/ai-features/do-swipey-ai-videos-have-sound",
+          "note": "Read sound/lip-sync rollout across newer video types, older Gallery clips may remain silent. No all-video audio guarantee, regeneration purchase or rollout date promised.",
+          "observedOn": "2026-11-26",
+          "webRecord": "turn1163view3",
+          "checkedAt": "2026-11-26T11:49:18.483Z",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261126-two-blogs/swipey-feed-muted-or-video-has-no-audio.json",
+              "sha256": "8bd1b0edc633ec1d7691c5fd50221a3b4eb1e70013e367963623c41156ccee4f"
+            }
+          ]
+        }
+      ],
+      "observations": [],
+      "certificateDigest": "73df255ddef23ad41d59bf828877d9d592764f520bd47ad627e9ffbb0c9bfbfa"
     }
   }
 }

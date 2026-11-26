@@ -1,0 +1,53 @@
+{
+  "domain": "swipeyai.fun",
+  "slug": "swipey-platform-creator-custom-community-origin",
+  "order": 9,
+  "reviewedAt": "2026-11-26T11:49:18.483Z",
+  "factsCheckedAt": "2026-11-26T11:49:18.483Z",
+  "contentSha256": "932f92e65a03e48861814850372749e9936ee7f5acb977a7372ca3beebb934ee",
+  "reviewStandard": "portfolio-basic-quality-20261027",
+  "releaseAt": "2026-12-10T16:20:12.000Z",
+  "readerQuestion": "What is different about a Platform Model, a Verified Creator persona and a Custom or Community AI?",
+  "applicableClaims": [
+    {
+      "name": "Swipey Help: companion origins and access types",
+      "url": "https://swipey.ai/faq/ai-features/platform-models-vs-verified-creator-models-vs-custom-ai",
+      "note": "Read current Platform, Verified Creator, Custom and Community distinctions, Premium versus creator Fan Club scope. Some platform live-video experiences are separate; no blanket human-live or always-AI interaction claim, no purchase recommendation.",
+      "observedOn": "2026-11-26",
+      "webRecord": "turn1163view0"
+    },
+    {
+      "name": "Swipey Help: creator AI personas",
+      "url": "https://swipey.ai/faq/for-creators/how-does-my-ai-persona-work",
+      "note": "Read AI persona as a digital representation that can interact while creator offline. Marketing income/24-7 availability/relationship guarantees not adopted. Artwork depicts original fictional adults, no real verified creator.",
+      "observedOn": "2026-11-26",
+      "webRecord": "turn1163view1"
+    }
+  ],
+  "exampleType": "Original illustrative guidance, not an unperformed product test",
+  "proofOfExistingPublicPrefix": "research/prepublish-tested-seo-20261023/runs/2026-11-26-two-blogs-per-site/sites/swipeyai.fun/baseline.json",
+  "illustration": {
+    "path": "public/assets/editorial-swipey-platform-creator-custom-community-origin.webp",
+    "sha256": "d41cb8c2e3717ad03e41d0298d318504f2c04b8abba3221d10939ac8ed6dd265",
+    "originalPngSha256": "7e647d3cc13cd2f2519eaea6937e8b7a0b5ac3639d4caa41545eb70610dbd675",
+    "width": 1672,
+    "height": 941,
+    "type": "Original imagegen editorial artwork",
+    "alt": "An original adult fictional woman compares three distinct illustrated adult portrait cards on a curved coral table, without verification badges or real-creator likenesses.",
+    "deliveryConversion": "WebP quality 92; original dimensions retained; no content alteration",
+    "visuallyReviewed": true
+  },
+  "editorialReview": {
+    "readerAction": "Use current category descriptions to understand who made the companion, what kind of interaction is represented and which access condition belongs to that page.",
+    "wordCount": 336,
+    "sourceLinksKeptInPrivateEvidence": true,
+    "factBasis": "Relevant primary documents and explicitly illustrative examples. No product operation, performance or actual print test is claimed.",
+    "reviewBasis": {
+      "intent": "What is different about a Platform Model, a Verified Creator persona and a Custom or Community AI?",
+      "independentValue": "Use current category descriptions to understand who made the companion, what kind of interaction is represented and which access condition belongs to that page.",
+      "image": "An original adult fictional woman compares three distinct illustrated adult portrait cards on a curved coral table, without verification badges or real-creator likenesses.",
+      "readability": "Individually edited answer-led prose and a bounded worked example; no copied brand-swap template.",
+      "layout": "Pending complete-build desktop/mobile checks; separately required before deployment."
+    }
+  }
+}

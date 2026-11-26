@@ -224,6 +224,56 @@
           "https://swipey.ai/faq/getting-started/how-swipey-ai-works"
         ]
       ]
+    },
+    {
+      "order": 9,
+      "slug": "swipey-platform-creator-custom-community-origin",
+      "title": "Swipey Companion Types: Read the Origin and Access Separately",
+      "readerQuestion": "What is different about a Platform Model, a Verified Creator persona and a Custom or Community AI?",
+      "releaseAt": "2026-12-10T16:20:12.000Z",
+      "notBefore": "2026-12-10T16:20:12.000Z",
+      "language": "en",
+      "approved": true,
+      "status": "editorially-reviewed",
+      "sourcesCheckedAt": "2026-11-26",
+      "reviewedSha256": "932f92e65a03e48861814850372749e9936ee7f5acb977a7372ca3beebb934ee",
+      "wordCount": 336,
+      "editorialIntent": "Use current category descriptions to understand who made the companion, what kind of interaction is represented and which access condition belongs to that page.",
+      "sources": [
+        [
+          "Swipey Help: companion origins and access types",
+          "https://swipey.ai/faq/ai-features/platform-models-vs-verified-creator-models-vs-custom-ai"
+        ],
+        [
+          "Swipey Help: creator AI personas",
+          "https://swipey.ai/faq/for-creators/how-does-my-ai-persona-work"
+        ]
+      ]
+    },
+    {
+      "order": 10,
+      "slug": "swipey-feed-muted-or-video-has-no-audio",
+      "title": "A Silent Swipey Video: Muted Card or No Audio in That Clip?",
+      "readerQuestion": "Why does a feed or Gallery video stay silent even after I try turning sound on?",
+      "releaseAt": "2026-12-17T16:20:12.000Z",
+      "notBefore": "2026-12-17T16:20:12.000Z",
+      "language": "en",
+      "approved": true,
+      "status": "editorially-reviewed",
+      "sourcesCheckedAt": "2026-11-26",
+      "reviewedSha256": "a3df10508588bea72ecd2ffcd182f15faa462a75ab2c57c930e6c63fdb1e8524",
+      "wordCount": 348,
+      "editorialIntent": "Check the individual card, device output and current audio rollout before treating every silent video as a broken generation.",
+      "sources": [
+        [
+          "Swipey Help: feed sound controls",
+          "https://swipey.ai/faq/ai-features/how-do-i-turn-sound-on-or-off-in-the-feed"
+        ],
+        [
+          "Swipey Help: video sound rollout",
+          "https://swipey.ai/faq/ai-features/do-swipey-ai-videos-have-sound"
+        ]
+      ]
     }
   ],
   "baselinePhase": 1,

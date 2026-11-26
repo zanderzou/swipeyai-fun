@@ -1,0 +1,53 @@
+{
+  "domain": "swipeyai.fun",
+  "slug": "swipey-feed-muted-or-video-has-no-audio",
+  "order": 10,
+  "reviewedAt": "2026-11-26T11:49:18.483Z",
+  "factsCheckedAt": "2026-11-26T11:49:18.483Z",
+  "contentSha256": "a3df10508588bea72ecd2ffcd182f15faa462a75ab2c57c930e6c63fdb1e8524",
+  "reviewStandard": "portfolio-basic-quality-20261027",
+  "releaseAt": "2026-12-17T16:20:12.000Z",
+  "readerQuestion": "Why does a feed or Gallery video stay silent even after I try turning sound on?",
+  "applicableClaims": [
+    {
+      "name": "Swipey Help: feed sound controls",
+      "url": "https://swipey.ai/faq/ai-features/how-do-i-turn-sound-on-or-off-in-the-feed",
+      "note": "Read currently updated four days ago: per-feed-card mute, device silent-mode check, older videos may have no audio.",
+      "observedOn": "2026-11-26",
+      "webRecord": "turn1163view2"
+    },
+    {
+      "name": "Swipey Help: video sound rollout",
+      "url": "https://swipey.ai/faq/ai-features/do-swipey-ai-videos-have-sound",
+      "note": "Read sound/lip-sync rollout across newer video types, older Gallery clips may remain silent. No all-video audio guarantee, regeneration purchase or rollout date promised.",
+      "observedOn": "2026-11-26",
+      "webRecord": "turn1163view3"
+    }
+  ],
+  "exampleType": "Original illustrative guidance, not an unperformed product test",
+  "proofOfExistingPublicPrefix": "research/prepublish-tested-seo-20261023/runs/2026-11-26-two-blogs-per-site/sites/swipeyai.fun/baseline.json",
+  "illustration": {
+    "path": "public/assets/editorial-swipey-feed-muted-or-video-has-no-audio.webp",
+    "sha256": "98c18a66c4c353e051f7cc1655c1c5e3e6745f26ce8286f6820b8bd0786dcd31",
+    "originalPngSha256": "b8d4ca1b3927bb60098756240eec6247160978c20e52b976ae58ab98e71ceaf6",
+    "width": 1672,
+    "height": 941,
+    "type": "Original imagegen editorial artwork",
+    "alt": "An original adult fictional woman in an opaque turquoise one-piece swimsuit wears headphones beside a plain phone and abstract gold sound-wave marks on a yacht deck.",
+    "deliveryConversion": "WebP quality 92; original dimensions retained; no content alteration",
+    "visuallyReviewed": true
+  },
+  "editorialReview": {
+    "readerAction": "Check the individual card, device output and current audio rollout before treating every silent video as a broken generation.",
+    "wordCount": 348,
+    "sourceLinksKeptInPrivateEvidence": true,
+    "factBasis": "Relevant primary documents and explicitly illustrative examples. No product operation, performance or actual print test is claimed.",
+    "reviewBasis": {
+      "intent": "Why does a feed or Gallery video stay silent even after I try turning sound on?",
+      "independentValue": "Check the individual card, device output and current audio rollout before treating every silent video as a broken generation.",
+      "image": "An original adult fictional woman in an opaque turquoise one-piece swimsuit wears headphones beside a plain phone and abstract gold sound-wave marks on a yacht deck.",
+      "readability": "Individually edited answer-led prose and a bounded worked example; no copied brand-swap template.",
+      "layout": "Pending complete-build desktop/mobile checks; separately required before deployment."
+    }
+  }
+}
