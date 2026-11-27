@@ -1,0 +1,53 @@
+{
+  "domain": "swipeyai.fun",
+  "slug": "swipey-chat-photo-or-generator-choose-image-route",
+  "order": 12,
+  "reviewedAt": "2026-11-27T01:15:20.188Z",
+  "factsCheckedAt": "2026-11-27T01:15:20.188Z",
+  "contentSha256": "48f64d396bb16965dcc446629baa6b3c1617303578fa64f1016f8ff449416164",
+  "reviewStandard": "portfolio-basic-quality-20261027",
+  "releaseAt": "2026-12-31T16:20:12.000Z",
+  "readerQuestion": "When should I request a picture in a Swipey chat, and when should I open the separate Generator?",
+  "applicableClaims": [
+    {
+      "name": "Swipey Help: How does AI image generation work?",
+      "url": "https://swipey.ai/faq/ai-features/how-does-ai-image-generation-work-on-swipey-ai",
+      "note": "Opened current help on images requested in a companion chat and on the separate Generator with style options. Provider consistency and broad availability claims are not presented as tested results.",
+      "observedOn": "2026-11-27",
+      "webRecord": "turn1209view1"
+    },
+    {
+      "name": "Swipey Help: What are Hearts?",
+      "url": "https://swipey.ai/faq/hearts-billing/what-are-hearts-on-swipey-ai",
+      "note": "Opened the current Hearts explainer. It identifies a currency used for media in chat and for other listed actions. No amount, bundle, free allocation or cost per request adopted.",
+      "observedOn": "2026-11-27",
+      "webRecord": "turn1226view0"
+    }
+  ],
+  "exampleType": "Original illustrative guidance, not an unperformed product test",
+  "proofOfExistingPublicPrefix": "research/prepublish-tested-seo-20261023/runs/2026-11-26-next-two-blogs-per-site/sites/swipeyai.fun/baseline.json",
+  "illustration": {
+    "path": "public/assets/editorial-swipey-chat-photo-or-generator-choose-image-route.webp",
+    "sha256": "24ef666770a3941f7106bd9942d7c2d71aee1f38aee08a445d0431898fc6d677",
+    "originalPngSha256": "0c9b258967abfc94f94e74add3d4b804883ece2c544780d4f4eb34c8be63cb4f",
+    "width": 1672,
+    "height": 941,
+    "type": "Original imagegen editorial artwork",
+    "alt": "Two editorial panels show a fictional adult at a pool house and a separate drawn fictional adult near a citrus tree.",
+    "deliveryConversion": "WebP quality 92; original dimensions retained; no content alteration",
+    "visuallyReviewed": true
+  },
+  "editorialReview": {
+    "readerAction": "Pick the image route based on whether the scene needs the current fictional companion or a new subject and style.",
+    "wordCount": 279,
+    "sourceLinksKeptInPrivateEvidence": true,
+    "factBasis": "Relevant primary documents and explicitly illustrative examples. No product operation, performance or actual print test is claimed.",
+    "reviewBasis": {
+      "intent": "When should I request a picture in a Swipey chat, and when should I open the separate Generator?",
+      "independentValue": "Pick the image route based on whether the scene needs the current fictional companion or a new subject and style.",
+      "image": "Two editorial panels show a fictional adult at a pool house and a separate drawn fictional adult near a citrus tree.",
+      "readability": "Individually edited answer-led prose and a bounded worked example; no copied brand-swap template.",
+      "layout": "Pending complete-build desktop/mobile checks; separately required before deployment."
+    }
+  }
+}

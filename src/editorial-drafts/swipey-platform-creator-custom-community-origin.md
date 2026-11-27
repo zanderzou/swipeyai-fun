@@ -2,7 +2,7 @@
 title: "Swipey Companion Types: Read the Origin and Access Separately"
 description: "Use current category descriptions to understand who made the companion, what kind of interaction is represented and which access condition belongs to that page."
 publishDate: "2026-12-11"
-updatedDate: "2026-12-11"
+updatedDate: "2026-11-26"
 category: "Practical Guides"
 readTime: "2 min read"
 answer: "Use current category descriptions to understand who made the companion, what kind of interaction is represented and which access condition belongs to that page."

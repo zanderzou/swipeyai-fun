@@ -4,7 +4,7 @@
   "order": 10,
   "reviewedAt": "2026-11-26T11:49:18.483Z",
   "factsCheckedAt": "2026-11-26T11:49:18.483Z",
-  "contentSha256": "a3df10508588bea72ecd2ffcd182f15faa462a75ab2c57c930e6c63fdb1e8524",
+  "contentSha256": "5a9e972be184a3ba06e2ea3efeef83552d39f4b2805e2229d4ee01807cdba5a1",
   "reviewStandard": "portfolio-basic-quality-20261027",
   "releaseAt": "2026-12-17T16:20:12.000Z",
   "readerQuestion": "Why does a feed or Gallery video stay silent even after I try turning sound on?",
@@ -49,5 +49,12 @@
       "readability": "Individually edited answer-led prose and a bounded worked example; no copied brand-swap template.",
       "layout": "Pending complete-build desktop/mobile checks; separately required before deployment."
     }
+  },
+  "reviewDateCorrection": {
+    "checkedAt": "2026-11-27T01:15:29.463Z",
+    "originalVerifiedReviewDate": "2026-11-26",
+    "previousContentSha256": "a3df10508588bea72ecd2ffcd182f15faa462a75ab2c57c930e6c63fdb1e8524",
+    "previousCertificateDigest": "73df255ddef23ad41d59bf828877d9d592764f520bd47ad627e9ffbb0c9bfbfa",
+    "change": "Use the real editorial review date in updatedDate. The published date, activation time, body, artwork, sources and previous review remain the same."
   }
 }

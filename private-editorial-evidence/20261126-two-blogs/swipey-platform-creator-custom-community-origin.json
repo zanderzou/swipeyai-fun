@@ -4,7 +4,7 @@
   "order": 9,
   "reviewedAt": "2026-11-26T11:49:18.483Z",
   "factsCheckedAt": "2026-11-26T11:49:18.483Z",
-  "contentSha256": "932f92e65a03e48861814850372749e9936ee7f5acb977a7372ca3beebb934ee",
+  "contentSha256": "fe5a16b34e074b18b24e38033ff4c1a3f552a04b78bd70fc7e6bf0fe04cd33c3",
   "reviewStandard": "portfolio-basic-quality-20261027",
   "releaseAt": "2026-12-10T16:20:12.000Z",
   "readerQuestion": "What is different about a Platform Model, a Verified Creator persona and a Custom or Community AI?",
@@ -49,5 +49,12 @@
       "readability": "Individually edited answer-led prose and a bounded worked example; no copied brand-swap template.",
       "layout": "Pending complete-build desktop/mobile checks; separately required before deployment."
     }
+  },
+  "reviewDateCorrection": {
+    "checkedAt": "2026-11-27T01:15:29.463Z",
+    "originalVerifiedReviewDate": "2026-11-26",
+    "previousContentSha256": "932f92e65a03e48861814850372749e9936ee7f5acb977a7372ca3beebb934ee",
+    "previousCertificateDigest": "85807ab0ef7724cfcf0e6a45ba640b639428a428d122b9c2c6936dcc2af8348c",
+    "change": "Use the real editorial review date in updatedDate. The published date, activation time, body, artwork, sources and previous review remain the same."
   }
 }

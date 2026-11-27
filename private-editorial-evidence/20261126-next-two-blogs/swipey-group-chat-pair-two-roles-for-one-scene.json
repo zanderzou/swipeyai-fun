@@ -1,0 +1,59 @@
+{
+  "domain": "swipeyai.fun",
+  "slug": "swipey-group-chat-pair-two-roles-for-one-scene",
+  "order": 11,
+  "reviewedAt": "2026-11-27T01:15:20.188Z",
+  "factsCheckedAt": "2026-11-27T01:15:20.188Z",
+  "contentSha256": "8f7bb5d88ba35bceedc6d70e8347a41e28bfb4a793c39c6c4c0dd65c07231cca",
+  "reviewStandard": "portfolio-basic-quality-20261027",
+  "releaseAt": "2026-12-24T16:20:12.000Z",
+  "readerQuestion": "How do I choose two Swipey companions for a group scene where both have something to contribute?",
+  "applicableClaims": [
+    {
+      "name": "Swipey Help: Can I chat with multiple characters at once?",
+      "url": "https://swipey.ai/faq/chat-relationship/can-i-chat-with-multiple-characters-at-once",
+      "note": "Opened the group FAQ. It documents two companions, compatible styles, selection of location and scenario, separate one-on-one progress, and no group-photo editing. No cost, credit amount or observed reply behavior used.",
+      "observedOn": "2026-11-27",
+      "webRecord": "turn1209view0"
+    },
+    {
+      "name": "Swipey Help: What is the relationship level with my AI companion?",
+      "url": "https://swipey.ai/faq/chat-relationship/what-is-the-relationship-level-with-my-ai-companion",
+      "note": "Opened the one-on-one relationship FAQ to distinguish its separate progress from group-scene setup. No level counts, current access promise or timeline adopted.",
+      "observedOn": "2026-11-27",
+      "webRecord": "turn1209view2"
+    }
+  ],
+  "exampleType": "Original illustrative guidance, not an unperformed product test",
+  "proofOfExistingPublicPrefix": "research/prepublish-tested-seo-20261023/runs/2026-11-26-next-two-blogs-per-site/sites/swipeyai.fun/baseline.json",
+  "illustration": {
+    "path": "public/assets/editorial-swipey-group-chat-pair-two-roles-for-one-scene.webp",
+    "sha256": "9b06c2363f4f3f08c0cf0b8a88fbcfe4a36514b8e1365177ce823817130f6cdd",
+    "originalPngSha256": "b9ab0c154acede7c8c09b57e66dd2e4952bd6c2f01c1d19a30de86b36500e9ae",
+    "width": 1672,
+    "height": 941,
+    "type": "Original imagegen editorial artwork",
+    "alt": "Two fictional adults plan a coastal route with a brass compass and a folded map.",
+    "deliveryConversion": "WebP quality 92; original dimensions retained; no content alteration",
+    "visuallyReviewed": true
+  },
+  "editorialReview": {
+    "readerAction": "Choose two companions in the same style, give them complementary roles and write an opening that gives each a decision.",
+    "wordCount": 268,
+    "sourceLinksKeptInPrivateEvidence": true,
+    "factBasis": "Relevant primary documents and explicitly illustrative examples. No product operation, performance or actual print test is claimed.",
+    "reviewBasis": {
+      "intent": "How do I choose two Swipey companions for a group scene where both have something to contribute?",
+      "independentValue": "Choose two companions in the same style, give them complementary roles and write an opening that gives each a decision.",
+      "image": "Two fictional adults plan a coastal route with a brass compass and a folded map.",
+      "readability": "Individually edited answer-led prose and a bounded worked example; no copied brand-swap template.",
+      "layout": "Pending complete-build desktop/mobile checks; separately required before deployment."
+    }
+  },
+  "stylePolish": {
+    "checkedAt": "2026-11-27T01:25:43.342Z",
+    "previousContentSha256": "d47e36a0438251b4e925945883572197cfb9985aeda1d1ceefbcdd2d6bf06f14",
+    "previousCertificateDigest": "61bba40a7411cdbeb5ada267c449769fdce08046cf5aafed2c2fd4ac11891678",
+    "change": "One wording adjustment. The factual claims, original art, source checks, review and activation dates are preserved."
+  }
+}

@@ -236,7 +236,7 @@
       "approved": true,
       "status": "editorially-reviewed",
       "sourcesCheckedAt": "2026-11-26",
-      "reviewedSha256": "932f92e65a03e48861814850372749e9936ee7f5acb977a7372ca3beebb934ee",
+      "reviewedSha256": "fe5a16b34e074b18b24e38033ff4c1a3f552a04b78bd70fc7e6bf0fe04cd33c3",
       "wordCount": 336,
       "editorialIntent": "Use current category descriptions to understand who made the companion, what kind of interaction is represented and which access condition belongs to that page.",
       "sources": [
@@ -261,7 +261,7 @@
       "approved": true,
       "status": "editorially-reviewed",
       "sourcesCheckedAt": "2026-11-26",
-      "reviewedSha256": "a3df10508588bea72ecd2ffcd182f15faa462a75ab2c57c930e6c63fdb1e8524",
+      "reviewedSha256": "5a9e972be184a3ba06e2ea3efeef83552d39f4b2805e2229d4ee01807cdba5a1",
       "wordCount": 348,
       "editorialIntent": "Check the individual card, device output and current audio rollout before treating every silent video as a broken generation.",
       "sources": [
@@ -272,6 +272,56 @@
         [
           "Swipey Help: video sound rollout",
           "https://swipey.ai/faq/ai-features/do-swipey-ai-videos-have-sound"
+        ]
+      ]
+    },
+    {
+      "order": 11,
+      "slug": "swipey-group-chat-pair-two-roles-for-one-scene",
+      "title": "Set Up a Swipey Group Chat With Two Useful Roles",
+      "readerQuestion": "How do I choose two Swipey companions for a group scene where both have something to contribute?",
+      "releaseAt": "2026-12-24T16:20:12.000Z",
+      "notBefore": "2026-12-24T16:20:12.000Z",
+      "language": "en",
+      "approved": true,
+      "status": "editorially-reviewed",
+      "sourcesCheckedAt": "2026-11-27",
+      "reviewedSha256": "8f7bb5d88ba35bceedc6d70e8347a41e28bfb4a793c39c6c4c0dd65c07231cca",
+      "wordCount": 268,
+      "editorialIntent": "Choose two companions in the same style, give them complementary roles and write an opening that gives each a decision.",
+      "sources": [
+        [
+          "Swipey Help: Can I chat with multiple characters at once?",
+          "https://swipey.ai/faq/chat-relationship/can-i-chat-with-multiple-characters-at-once"
+        ],
+        [
+          "Swipey Help: What is the relationship level with my AI companion?",
+          "https://swipey.ai/faq/chat-relationship/what-is-the-relationship-level-with-my-ai-companion"
+        ]
+      ]
+    },
+    {
+      "order": 12,
+      "slug": "swipey-chat-photo-or-generator-choose-image-route",
+      "title": "Choose Between a Swipey Chat Photo and the Generator",
+      "readerQuestion": "When should I request a picture in a Swipey chat, and when should I open the separate Generator?",
+      "releaseAt": "2026-12-31T16:20:12.000Z",
+      "notBefore": "2026-12-31T16:20:12.000Z",
+      "language": "en",
+      "approved": true,
+      "status": "editorially-reviewed",
+      "sourcesCheckedAt": "2026-11-27",
+      "reviewedSha256": "48f64d396bb16965dcc446629baa6b3c1617303578fa64f1016f8ff449416164",
+      "wordCount": 279,
+      "editorialIntent": "Pick the image route based on whether the scene needs the current fictional companion or a new subject and style.",
+      "sources": [
+        [
+          "Swipey Help: How does AI image generation work?",
+          "https://swipey.ai/faq/ai-features/how-does-ai-image-generation-work-on-swipey-ai"
+        ],
+        [
+          "Swipey Help: What are Hearts?",
+          "https://swipey.ai/faq/hearts-billing/what-are-hearts-on-swipey-ai"
         ]
       ]
     }

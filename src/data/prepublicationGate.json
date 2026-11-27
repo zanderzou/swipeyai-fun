@@ -396,7 +396,7 @@
       "order": 9,
       "releaseAt": "2026-12-10T16:20:12.000Z",
       "activationAt": "2026-12-10T16:20:12.000Z",
-      "contentSha256": "932f92e65a03e48861814850372749e9936ee7f5acb977a7372ca3beebb934ee",
+      "contentSha256": "fe5a16b34e074b18b24e38033ff4c1a3f552a04b78bd70fc7e6bf0fe04cd33c3",
       "skill": {
         "name": "write-tested-seo",
         "version": "1.5"
@@ -424,7 +424,7 @@
           "evidence": [
             {
               "path": "private-editorial-evidence/20261126-two-blogs/swipey-platform-creator-custom-community-origin.json",
-              "sha256": "9d23c72fd1bb62a7db7fa6d4284105317297a5082ba71950ee31a86667c926b2"
+              "sha256": "a4a114799a61d577140b9bb5333cb6d3a18bfc08978737f108b4fcf2c4e16b61"
             }
           ]
         },
@@ -439,13 +439,13 @@
           "evidence": [
             {
               "path": "private-editorial-evidence/20261126-two-blogs/swipey-platform-creator-custom-community-origin.json",
-              "sha256": "9d23c72fd1bb62a7db7fa6d4284105317297a5082ba71950ee31a86667c926b2"
+              "sha256": "a4a114799a61d577140b9bb5333cb6d3a18bfc08978737f108b4fcf2c4e16b61"
             }
           ]
         }
       ],
       "observations": [],
-      "certificateDigest": "85807ab0ef7724cfcf0e6a45ba640b639428a428d122b9c2c6936dcc2af8348c"
+      "certificateDigest": "9c48ebb4f4c73f73fbe2444b19d36b0036cbb814584830260425cd0829b57977"
     },
     "swipey-feed-muted-or-video-has-no-audio": {
       "schemaVersion": 1,
@@ -454,7 +454,7 @@
       "order": 10,
       "releaseAt": "2026-12-17T16:20:12.000Z",
       "activationAt": "2026-12-17T16:20:12.000Z",
-      "contentSha256": "a3df10508588bea72ecd2ffcd182f15faa462a75ab2c57c930e6c63fdb1e8524",
+      "contentSha256": "5a9e972be184a3ba06e2ea3efeef83552d39f4b2805e2229d4ee01807cdba5a1",
       "skill": {
         "name": "write-tested-seo",
         "version": "1.5"
@@ -482,7 +482,7 @@
           "evidence": [
             {
               "path": "private-editorial-evidence/20261126-two-blogs/swipey-feed-muted-or-video-has-no-audio.json",
-              "sha256": "8bd1b0edc633ec1d7691c5fd50221a3b4eb1e70013e367963623c41156ccee4f"
+              "sha256": "28bb7674abc6f84fcfcc126d4d51d6d7b26f213ed7a267a67b5a97f8e3a6c4b2"
             }
           ]
         },
@@ -497,13 +497,147 @@
           "evidence": [
             {
               "path": "private-editorial-evidence/20261126-two-blogs/swipey-feed-muted-or-video-has-no-audio.json",
-              "sha256": "8bd1b0edc633ec1d7691c5fd50221a3b4eb1e70013e367963623c41156ccee4f"
+              "sha256": "28bb7674abc6f84fcfcc126d4d51d6d7b26f213ed7a267a67b5a97f8e3a6c4b2"
             }
           ]
         }
       ],
       "observations": [],
-      "certificateDigest": "73df255ddef23ad41d59bf828877d9d592764f520bd47ad627e9ffbb0c9bfbfa"
+      "certificateDigest": "75396e4f348f298bc7e5646d7d0457bd57c114eb9582bccf052b9855e3675537"
+    },
+    "swipey-group-chat-pair-two-roles-for-one-scene": {
+      "schemaVersion": 1,
+      "domain": "swipeyai.fun",
+      "slug": "swipey-group-chat-pair-two-roles-for-one-scene",
+      "order": 11,
+      "releaseAt": "2026-12-24T16:20:12.000Z",
+      "activationAt": "2026-12-24T16:20:12.000Z",
+      "contentSha256": "8f7bb5d88ba35bceedc6d70e8347a41e28bfb4a793c39c6c4c0dd65c07231cca",
+      "skill": {
+        "name": "write-tested-seo",
+        "version": "1.5"
+      },
+      "reviewStandard": "portfolio-basic-quality-20261027",
+      "status": "validated",
+      "reviewedAt": "2026-11-27T01:15:20.188Z",
+      "factsCheckedAt": "2026-11-27T01:15:20.188Z",
+      "editorialReview": {
+        "readable": true,
+        "useful": true,
+        "factual": true,
+        "experienceClaims": "none",
+        "note": "Relevant primary documents and explicitly illustrative examples. No product operation, performance or actual print test is claimed."
+      },
+      "officialSources": [
+        {
+          "name": "Swipey Help: Can I chat with multiple characters at once?",
+          "url": "https://swipey.ai/faq/chat-relationship/can-i-chat-with-multiple-characters-at-once",
+          "note": "Opened the group FAQ. It documents two companions, compatible styles, selection of location and scenario, separate one-on-one progress, and no group-photo editing. No cost, credit amount or observed reply behavior used.",
+          "observedOn": "2026-11-27",
+          "webRecord": "turn1209view0",
+          "checkedAt": "2026-11-27T01:15:20.188Z",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261126-next-two-blogs/swipey-group-chat-pair-two-roles-for-one-scene.json",
+              "sha256": "d35553afb2e9a80837c9f50d74829376aa816e7cdfdea7f351d5a55439fd87bd"
+            }
+          ]
+        },
+        {
+          "name": "Swipey Help: What is the relationship level with my AI companion?",
+          "url": "https://swipey.ai/faq/chat-relationship/what-is-the-relationship-level-with-my-ai-companion",
+          "note": "Opened the one-on-one relationship FAQ to distinguish its separate progress from group-scene setup. No level counts, current access promise or timeline adopted.",
+          "observedOn": "2026-11-27",
+          "webRecord": "turn1209view2",
+          "checkedAt": "2026-11-27T01:15:20.188Z",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261126-next-two-blogs/swipey-group-chat-pair-two-roles-for-one-scene.json",
+              "sha256": "d35553afb2e9a80837c9f50d74829376aa816e7cdfdea7f351d5a55439fd87bd"
+            }
+          ]
+        }
+      ],
+      "observations": [],
+      "certificateDigest": "2f00a354066811e35d3c7d1bbed7d8149053e51edd054db9b5fd96abe1414487"
+    },
+    "swipey-chat-photo-or-generator-choose-image-route": {
+      "schemaVersion": 1,
+      "domain": "swipeyai.fun",
+      "slug": "swipey-chat-photo-or-generator-choose-image-route",
+      "order": 12,
+      "releaseAt": "2026-12-31T16:20:12.000Z",
+      "activationAt": "2026-12-31T16:20:12.000Z",
+      "contentSha256": "48f64d396bb16965dcc446629baa6b3c1617303578fa64f1016f8ff449416164",
+      "skill": {
+        "name": "write-tested-seo",
+        "version": "1.5"
+      },
+      "reviewStandard": "portfolio-basic-quality-20261027",
+      "status": "validated",
+      "reviewedAt": "2026-11-27T01:15:20.188Z",
+      "factsCheckedAt": "2026-11-27T01:15:20.188Z",
+      "editorialReview": {
+        "readable": true,
+        "useful": true,
+        "factual": true,
+        "experienceClaims": "none",
+        "note": "Relevant primary documents and explicitly illustrative examples. No product operation, performance or actual print test is claimed."
+      },
+      "officialSources": [
+        {
+          "name": "Swipey Help: How does AI image generation work?",
+          "url": "https://swipey.ai/faq/ai-features/how-does-ai-image-generation-work-on-swipey-ai",
+          "note": "Opened current help on images requested in a companion chat and on the separate Generator with style options. Provider consistency and broad availability claims are not presented as tested results.",
+          "observedOn": "2026-11-27",
+          "webRecord": "turn1209view1",
+          "checkedAt": "2026-11-27T01:15:20.188Z",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261126-next-two-blogs/swipey-chat-photo-or-generator-choose-image-route.json",
+              "sha256": "981c6e9d9b70e0db29306d97d13db417a9158ea23cd371e9b95595503e35ff33"
+            }
+          ]
+        },
+        {
+          "name": "Swipey Help: What are Hearts?",
+          "url": "https://swipey.ai/faq/hearts-billing/what-are-hearts-on-swipey-ai",
+          "note": "Opened the current Hearts explainer. It identifies a currency used for media in chat and for other listed actions. No amount, bundle, free allocation or cost per request adopted.",
+          "observedOn": "2026-11-27",
+          "webRecord": "turn1226view0",
+          "checkedAt": "2026-11-27T01:15:20.188Z",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261126-next-two-blogs/swipey-chat-photo-or-generator-choose-image-route.json",
+              "sha256": "981c6e9d9b70e0db29306d97d13db417a9158ea23cd371e9b95595503e35ff33"
+            }
+          ]
+        }
+      ],
+      "observations": [],
+      "certificateDigest": "f87f915fdd2c182e51dd5e8bdcc77dda1691d5fa4f2675bd021ddfbe40f5f0c1"
+    }
+  },
+  "activationReceipts": {
+    "swipey-edit-ai-look-voice-personality-rules": {
+      "domain": "swipeyai.fun",
+      "slug": "swipey-edit-ai-look-voice-personality-rules",
+      "releaseAt": "2026-11-26T16:20:12.000Z",
+      "activationAt": "2026-11-26T16:20:12.000Z",
+      "contentSha256": "90cb83b710c04ce0e1d378a5133bd3899706722d8baa7c67d0ddd9dd9ff4ba54",
+      "certificateDigest": "13b75d375d34d450e8534e2c5334bdd3676c1d7faf984f908dac39b726075792",
+      "deployedAt": "2026-11-26T11:57:53.158839Z",
+      "productionVerifiedAt": "2026-11-27T00:56:53.843Z",
+      "evidence": [
+        {
+          "path": "private-editorial-evidence/20261127-activations/swipey-edit-ai-look-voice-personality-rules.json",
+          "sha256": "1310161ed0082172658f59f7d7ec5603ff891a3914bea3578fd3e736242b2c45"
+        }
+      ]
     }
   }
 }

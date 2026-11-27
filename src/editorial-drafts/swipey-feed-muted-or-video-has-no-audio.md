@@ -2,7 +2,7 @@
 title: "A Silent Swipey Video: Muted Card or No Audio in That Clip?"
 description: "Check the individual card, device output and current audio rollout before treating every silent video as a broken generation."
 publishDate: "2026-12-18"
-updatedDate: "2026-12-18"
+updatedDate: "2026-11-26"
 category: "Practical Guides"
 readTime: "2 min read"
 answer: "Check the individual card, device output and current audio rollout before treating every silent video as a broken generation."
