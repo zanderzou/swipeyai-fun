@@ -324,6 +324,31 @@
           "https://swipey.ai/faq/hearts-billing/what-are-hearts-on-swipey-ai"
         ]
       ]
+    },
+    {
+      "order": 13,
+      "slug": "swipey-make-me-move-choose-an-existing-chat-photo",
+      "title": "Which Swipey Chat Photo Should You Use for Make Me Move?",
+      "readerQuestion": "Which Swipey Chat Photo Should You Use for Make Me Move?",
+      "releaseAt": "2027-01-07T16:20:12.000Z",
+      "notBefore": "2027-01-07T16:20:12.000Z",
+      "language": "en",
+      "approved": true,
+      "status": "editorially-reviewed",
+      "sourcesCheckedAt": "2026-12-01",
+      "reviewedSha256": "b5797f01af065d0fc4eeb849766d3f5fec276ac595d0277c53e4e5b62be15611",
+      "wordCount": 266,
+      "editorialIntent": "Choose a photo already sent in chat by checking the visible starting pose, room for movement and the detail that should stay recognizable.",
+      "sources": [
+        [
+          "swipey.ai — what is make me move on swipey ai",
+          "https://swipey.ai/faq/ai-features/what-is-make-me-move-on-swipey-ai"
+        ],
+        [
+          "swipey.ai — how swipey ai works",
+          "https://swipey.ai/faq/getting-started/how-swipey-ai-works"
+        ]
+      ]
     }
   ],
   "baselinePhase": 1,

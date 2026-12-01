@@ -620,6 +620,58 @@
       ],
       "observations": [],
       "certificateDigest": "f87f915fdd2c182e51dd5e8bdcc77dda1691d5fa4f2675bd021ddfbe40f5f0c1"
+    },
+    "swipey-make-me-move-choose-an-existing-chat-photo": {
+      "schemaVersion": 1,
+      "domain": "swipeyai.fun",
+      "slug": "swipey-make-me-move-choose-an-existing-chat-photo",
+      "order": 13,
+      "releaseAt": "2027-01-07T16:20:12.000Z",
+      "activationAt": "2027-01-07T16:20:12.000Z",
+      "contentSha256": "b5797f01af065d0fc4eeb849766d3f5fec276ac595d0277c53e4e5b62be15611",
+      "skill": {
+        "name": "write-tested-seo",
+        "version": "1.5"
+      },
+      "reviewStandard": "portfolio-basic-quality-20261027",
+      "status": "validated",
+      "reviewedAt": "2026-12-01T09:51:37.305Z",
+      "factsCheckedAt": "2026-12-01T09:51:37.305Z",
+      "editorialReview": {
+        "readable": true,
+        "useful": true,
+        "factual": true,
+        "experienceClaims": "none",
+        "note": "Reviewed original source-supported guidance and expressly illustrative examples."
+      },
+      "officialSources": [
+        {
+          "name": "swipey.ai — what is make me move on swipey ai",
+          "url": "https://swipey.ai/faq/ai-features/what-is-make-me-move-on-swipey-ai",
+          "checkedAt": "2026-12-01",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261201-weekly-guide/swipey-make-me-move-choose-an-existing-chat-photo.json",
+              "sha256": "4a66e87a86fe88b8cdfff6050e5042b1b2d6aac619f959fc779da9e3696e9fa2"
+            }
+          ]
+        },
+        {
+          "name": "swipey.ai — how swipey ai works",
+          "url": "https://swipey.ai/faq/getting-started/how-swipey-ai-works",
+          "checkedAt": "2026-12-01",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261201-weekly-guide/swipey-make-me-move-choose-an-existing-chat-photo.json",
+              "sha256": "4a66e87a86fe88b8cdfff6050e5042b1b2d6aac619f959fc779da9e3696e9fa2"
+            }
+          ]
+        }
+      ],
+      "observations": [],
+      "certificateDigest": "12c74a9382e51c3aad88eec7840f2fce5fabe2d5a942d15bbb1903c8d2356d33"
     }
   },
   "activationReceipts": {

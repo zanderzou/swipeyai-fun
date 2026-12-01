@@ -1,0 +1,54 @@
+{
+  "domain": "swipeyai.fun",
+  "slug": "swipey-make-me-move-choose-an-existing-chat-photo",
+  "order": 13,
+  "releaseAt": "2027-01-07T16:20:12.000Z",
+  "reviewedAt": "2026-12-01T09:51:37.305Z",
+  "contentSha256": "b5797f01af065d0fc4eeb849766d3f5fec276ac595d0277c53e4e5b62be15611",
+  "readerTask": "Choose a photo already sent in chat by checking the visible starting pose, room for movement and the detail that should stay recognizable.",
+  "sources": [
+    {
+      "url": "https://swipey.ai/faq/ai-features/what-is-make-me-move-on-swipey-ai",
+      "note": "Swipey describes Make Me Move as animating a photo already sent by the companion in that chat.",
+      "checkedAt": "2026-12-01",
+      "name": "swipey.ai — what is make me move on swipey ai"
+    },
+    {
+      "url": "https://swipey.ai/faq/getting-started/how-swipey-ai-works",
+      "note": "Swipey distinguishes asking for an image, animating a photo, and extending video scenes.",
+      "checkedAt": "2026-12-01",
+      "name": "swipey.ai — how swipey ai works"
+    }
+  ],
+  "articleReview": {
+    "domain": "swipeyai.fun",
+    "slug": "swipey-make-me-move-choose-an-existing-chat-photo",
+    "guideSha256": "62f4e62180a4cef336c810b20afc3c05637ab8ae0c7088f2d5e6dab146331d5b",
+    "scores": {
+      "intent": 5,
+      "facts": 4,
+      "value": 5,
+      "readability": 4
+    },
+    "notes": "Starts from an existing companion chat photo and checks whether the hat and its intended path are in frame.",
+    "checkedAt": "2026-12-01T09:08:45.914Z",
+    "sourceUrls": [
+      "https://swipey.ai/faq/ai-features/what-is-make-me-move-on-swipey-ai",
+      "https://swipey.ai/faq/getting-started/how-swipey-ai-works"
+    ],
+    "nearbyTopicsReviewed": [
+      "swipey-chat-photo-or-generator-choose-image-route",
+      "swipey-group-chat-pair-two-roles-for-one-scene",
+      "swipey-ai-vs-candy-ai"
+    ]
+  },
+  "illustration": {
+    "alt": "Two beach portraits compare a tightly cropped raised arm with a wider frame that includes the hand and hat.",
+    "sha256": "151f22c756e6cea75445de749cfadec17a3b5b536cf971c417e3020f1aee228b",
+    "path": "public/assets/editorial-swipey-make-me-move-choose-an-existing-chat-photo.webp",
+    "review": "Visually inspected the final WebP on the numbered editorial proof sheet; alternative text describes the visible objects and action.",
+    "source": "C:\\Users\\zande\\.codex\\generated_images\\01a230bb-e188-7a61-8f40-3fb169231627\\exec-0466ef29-4ac9-4f87-b699-6a8e36b318e2.png",
+    "checkedAt": "2026-12-01T09:24:57.782447+00:00"
+  },
+  "experienceClaims": "No account-level product test claimed."
+}
