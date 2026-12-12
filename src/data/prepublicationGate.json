@@ -672,6 +672,73 @@
       ],
       "observations": [],
       "certificateDigest": "12c74a9382e51c3aad88eec7840f2fce5fabe2d5a942d15bbb1903c8d2356d33"
+    },
+    "swipey-group-scene-keep-shared-staging-note": {
+      "schemaVersion": 1,
+      "domain": "swipeyai.fun",
+      "slug": "swipey-group-scene-keep-shared-staging-note",
+      "order": 14,
+      "releaseAt": "2027-01-14T16:20:12.000Z",
+      "activationAt": "2027-01-14T16:20:12.000Z",
+      "contentSha256": "a7fb903a5a7b1cf8c66acb9a226c0aee87a5326ac234de5d6adeb091d2efbc28",
+      "skill": {
+        "name": "write-tested-seo",
+        "version": "1.5"
+      },
+      "reviewStandard": "portfolio-basic-quality-20261027",
+      "status": "validated",
+      "reviewedAt": "2026-12-12T03:19:19.143Z",
+      "factsCheckedAt": "2026-12-12T03:19:19.143Z",
+      "editorialReview": {
+        "readable": true,
+        "useful": true,
+        "factual": true,
+        "experienceClaims": "none",
+        "note": "Reviewed as a source-supported informational guide."
+      },
+      "officialSources": [
+        {
+          "name": "Swipey AI FAQ: Can I chat with multiple characters at once?",
+          "url": "https://swipey.ai/faq/chat-relationship/can-i-chat-with-multiple-characters-at-once",
+          "checkedAt": "2026-12-12T03:16:17.831Z",
+          "supports": "Official group-chat context, without assuming memory or staging controls.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261212-weekly-guide/swipey-group-scene-keep-shared-staging-note.json",
+              "sha256": "593f16e749abb5b272f1172d3091e5eb4a06fe3b289f69d9e699d4a092f6ed9e"
+            }
+          ]
+        },
+        {
+          "name": "Swipey AI FAQ: How Swipey AI works",
+          "url": "https://swipey.ai/faq/getting-started/how-swipey-ai-works",
+          "checkedAt": "2026-12-12T03:16:17.831Z",
+          "supports": "Official overview of character conversations.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261212-weekly-guide/swipey-group-scene-keep-shared-staging-note.json",
+              "sha256": "593f16e749abb5b272f1172d3091e5eb4a06fe3b289f69d9e699d4a092f6ed9e"
+            }
+          ]
+        },
+        {
+          "name": "Purdue OWL: How to Outline",
+          "url": "https://owl.purdue.edu/owl/general_writing/the_writing_process/developing_an_outline/how_to_outline.html",
+          "checkedAt": "2026-12-12T03:16:17.831Z",
+          "supports": "A creative outline can track character actions and scene relationships.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261212-weekly-guide/swipey-group-scene-keep-shared-staging-note.json",
+              "sha256": "593f16e749abb5b272f1172d3091e5eb4a06fe3b289f69d9e699d4a092f6ed9e"
+            }
+          ]
+        }
+      ],
+      "observations": [],
+      "certificateDigest": "6c0f0334c4cf0c63cc9d4af30670f2477248b46782f926889ab2d223a76591ef"
     }
   },
   "activationReceipts": {

@@ -1,0 +1,52 @@
+{
+  "domain": "swipeyai.fun",
+  "slug": "swipey-group-scene-keep-shared-staging-note",
+  "reviewedAt": "2026-12-12T03:19:19.143Z",
+  "releaseAt": "2027-01-14T16:20:12.000Z",
+  "contentSha256": "a7fb903a5a7b1cf8c66acb9a226c0aee87a5326ac234de5d6adeb091d2efbc28",
+  "bodyWords": 1072,
+  "sources": [
+    {
+      "name": "Swipey AI FAQ: Can I chat with multiple characters at once?",
+      "url": "https://swipey.ai/faq/chat-relationship/can-i-chat-with-multiple-characters-at-once",
+      "checkedAt": "2026-12-12T03:16:17.831Z",
+      "supports": "Official group-chat context, without assuming memory or staging controls."
+    },
+    {
+      "name": "Swipey AI FAQ: How Swipey AI works",
+      "url": "https://swipey.ai/faq/getting-started/how-swipey-ai-works",
+      "checkedAt": "2026-12-12T03:16:17.831Z",
+      "supports": "Official overview of character conversations."
+    },
+    {
+      "name": "Purdue OWL: How to Outline",
+      "url": "https://owl.purdue.edu/owl/general_writing/the_writing_process/developing_an_outline/how_to_outline.html",
+      "checkedAt": "2026-12-12T03:16:17.831Z",
+      "supports": "A creative outline can track character actions and scene relationships."
+    }
+  ],
+  "editorialReview": {
+    "bodyWordCount": 1072,
+    "standard": "portfolio-basic-quality-20261027",
+    "scores": {
+      "intent": 4,
+      "facts": 4,
+      "independentValue": 4,
+      "image": 4,
+      "readability": 4,
+      "delivery": 4
+    },
+    "basis": "Original staging map shows spatial continuity, one actor movement, evidence access, and two downstream fixes. No product memory claim or private data.",
+    "exampleType": "Original illustrative example",
+    "productTestClaims": false,
+    "remainingChecks": "Native site integration, desktop/mobile rendering, and publication verification."
+  },
+  "readerTask": "How do I keep track of where two Swipey group-chat characters are without giving them both the same response or knowledge?",
+  "illustration": {
+    "path": "public/assets/editorial-swipey-group-scene-keep-shared-staging-note.webp",
+    "sha256": "83abe8d9572d52300023dd9280f6bf86298b71d9023a0bb58aad740cf7ec0de3",
+    "alt": "A shared workshop note shows one character near a window and another at the door before either moves.",
+    "originalSha256": "693d0acd388f2ea2e66bc9c676741bfae424c2efb5a050b1627e5fce22e4eb7a"
+  },
+  "experienceClaims": "Source-supported informational guide. No account-level testing claim."
+}

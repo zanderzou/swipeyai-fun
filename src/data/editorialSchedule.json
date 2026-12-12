@@ -349,6 +349,35 @@
           "https://swipey.ai/faq/getting-started/how-swipey-ai-works"
         ]
       ]
+    },
+    {
+      "order": 14,
+      "slug": "swipey-group-scene-keep-shared-staging-note",
+      "title": "Keep a Shared Staging Note for a Swipey Group Scene",
+      "readerQuestion": "How do I keep track of where two Swipey group-chat characters are without giving them both the same response or knowledge?",
+      "releaseAt": "2027-01-14T16:20:12.000Z",
+      "notBefore": "2027-01-14T16:20:12.000Z",
+      "language": "en",
+      "approved": true,
+      "status": "editorially-reviewed",
+      "sourcesCheckedAt": "2026-12-12",
+      "reviewedSha256": "a7fb903a5a7b1cf8c66acb9a226c0aee87a5326ac234de5d6adeb091d2efbc28",
+      "wordCount": 1072,
+      "editorialIntent": "Track where fictional characters are in a scene so a location change, a shared view, or a line heard from another room stays consistent across turns.",
+      "sources": [
+        [
+          "Swipey AI FAQ: Can I chat with multiple characters at once?",
+          "https://swipey.ai/faq/chat-relationship/can-i-chat-with-multiple-characters-at-once"
+        ],
+        [
+          "Swipey AI FAQ: How Swipey AI works",
+          "https://swipey.ai/faq/getting-started/how-swipey-ai-works"
+        ],
+        [
+          "Purdue OWL: How to Outline",
+          "https://owl.purdue.edu/owl/general_writing/the_writing_process/developing_an_outline/how_to_outline.html"
+        ]
+      ]
     }
   ],
   "baselinePhase": 1,
