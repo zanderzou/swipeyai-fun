@@ -739,6 +739,60 @@
       ],
       "observations": [],
       "certificateDigest": "6c0f0334c4cf0c63cc9d4af30670f2477248b46782f926889ab2d223a76591ef"
+    },
+    "swipey-feed-character-interests": {
+      "schemaVersion": 1,
+      "domain": "swipeyai.fun",
+      "slug": "swipey-feed-character-interests",
+      "order": 15,
+      "releaseAt": "2027-01-21T16:20:12.000Z",
+      "activationAt": "2027-01-21T16:20:12.000Z",
+      "contentSha256": "ff51c6817e21ce52af15d1ae1401e3ed0cb8ec89b3167c429835f8746b3fb16b",
+      "skill": {
+        "name": "write-tested-seo",
+        "version": "1.5"
+      },
+      "reviewStandard": "portfolio-basic-quality-20261027",
+      "status": "validated",
+      "reviewedAt": "2026-12-19T15:56:07.496Z",
+      "factsCheckedAt": "2026-12-19T15:56:07.496Z",
+      "editorialReview": {
+        "readable": true,
+        "useful": true,
+        "factual": true,
+        "experienceClaims": "none",
+        "note": "Reviewed as a source-supported informational guide."
+      },
+      "officialSources": [
+        {
+          "name": "Sentence Clarity - Purdue OWL® - Purdue University",
+          "url": "https://owl.purdue.edu/owl/general_writing/mechanics/sentence_clarity.html",
+          "checkedAt": "2026-12-19T15:14:52.917Z",
+          "supports": "Moving from familiar details to new information.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261219-weekly-guide/swipey-feed-character-interests.json",
+              "sha256": "185e0e6eaced5171d48b0a85dc9e13152ad2473ef95564cce9494a1abe41f982"
+            }
+          ]
+        },
+        {
+          "name": "Character Design | docs.ST.app",
+          "url": "https://docs.sillytavern.app/usage/core-concepts/characterdesign/",
+          "checkedAt": "2026-12-19T15:15:24.370Z",
+          "supports": "Appearance and background as distinct descriptive information.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261219-weekly-guide/swipey-feed-character-interests.json",
+              "sha256": "185e0e6eaced5171d48b0a85dc9e13152ad2473ef95564cce9494a1abe41f982"
+            }
+          ]
+        }
+      ],
+      "observations": [],
+      "certificateDigest": "1e73a6b6b2ee3fc2a23037ec9cf7399c068397697df3fd8131c9fd9b97308801"
     }
   },
   "activationReceipts": {

@@ -378,6 +378,31 @@
           "https://owl.purdue.edu/owl/general_writing/the_writing_process/developing_an_outline/how_to_outline.html"
         ]
       ]
+    },
+    {
+      "order": 15,
+      "slug": "swipey-feed-character-interests",
+      "title": "Turn a Swipey Feed Detail Into a Question About Interests",
+      "readerQuestion": "How do I start a conversation from a character image without inventing a hobby for the person in it?",
+      "releaseAt": "2027-01-21T16:20:12.000Z",
+      "notBefore": "2027-01-21T16:20:12.000Z",
+      "language": "en",
+      "approved": true,
+      "status": "editorially-reviewed",
+      "sourcesCheckedAt": "2026-12-19",
+      "reviewedSha256": "ff51c6817e21ce52af15d1ae1401e3ed0cb8ec89b3167c429835f8746b3fb16b",
+      "wordCount": 1072,
+      "editorialIntent": "Use a fictional pottery photo to separate what a character shows, what you suspect and what you can ask in a first conversation.",
+      "sources": [
+        [
+          "Sentence Clarity - Purdue OWL® - Purdue University",
+          "https://owl.purdue.edu/owl/general_writing/mechanics/sentence_clarity.html"
+        ],
+        [
+          "Character Design | docs.ST.app",
+          "https://docs.sillytavern.app/usage/core-concepts/characterdesign/"
+        ]
+      ]
     }
   ],
   "baselinePhase": 1,

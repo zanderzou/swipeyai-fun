@@ -1,0 +1,35 @@
+{
+  "domain": "swipeyai.fun",
+  "slug": "swipey-feed-character-interests",
+  "reviewedAt": "2026-12-19T15:56:07.496Z",
+  "releaseAt": "2027-01-21T16:20:12.000Z",
+  "contentSha256": "ff51c6817e21ce52af15d1ae1401e3ed0cb8ec89b3167c429835f8746b3fb16b",
+  "bodyWords": 1072,
+  "sources": [
+    {
+      "name": "Sentence Clarity - Purdue OWL® - Purdue University",
+      "url": "https://owl.purdue.edu/owl/general_writing/mechanics/sentence_clarity.html",
+      "checkedAt": "2026-12-19T15:14:52.917Z",
+      "supports": "Moving from familiar details to new information."
+    },
+    {
+      "name": "Character Design | docs.ST.app",
+      "url": "https://docs.sillytavern.app/usage/core-concepts/characterdesign/",
+      "checkedAt": "2026-12-19T15:15:24.370Z",
+      "supports": "Appearance and background as distinct descriptive information."
+    }
+  ],
+  "editorialReview": {
+    "standard": "portfolio-basic-quality-20261027",
+    "notes": "Read three possible roles from an imaginary feed image and tested the opening against each. No live profile or catalog is described.",
+    "wordCount": 1072
+  },
+  "readerTask": "How do I start a conversation from a character image without inventing a hobby for the person in it?",
+  "illustration": {
+    "path": "public/assets/editorial-swipey-feed-character-interests.webp",
+    "sha256": "c92fbb22d9937e0e27dbf7bcebaa07403c361bf509671f53ab6fe5a932230388",
+    "alt": "A pottery photo suggests several roles and leaves the character free to name one.",
+    "originalSha256": "5eaac4ad5ae424973438d4024002931e029857207c73e50b06796189cec3cf2e"
+  },
+  "experienceClaims": "Source-supported informational guide. No account-level testing claim."
+}
