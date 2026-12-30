@@ -403,6 +403,64 @@
           "https://docs.sillytavern.app/usage/core-concepts/characterdesign/"
         ]
       ]
+    },
+    {
+      "order": 16,
+      "slug": "swipey-ai-profile-second-meeting",
+      "title": "Give a Swipey AI Profile a Reason for a Second Meeting",
+      "readerQuestion": "How can I choose a character detail that will still be interesting after the first question has been answered?",
+      "releaseAt": "2027-01-28T16:20:12.000Z",
+      "notBefore": "2027-01-28T16:20:12.000Z",
+      "language": "en",
+      "approved": true,
+      "status": "editorially-reviewed",
+      "sourcesCheckedAt": "2026-12-30",
+      "reviewedSha256": "deb68c26026d47cbfbc0db67f4c958fc58c47f15249dc503fd55c2c4ab4f493a",
+      "wordCount": 1059,
+      "editorialIntent": "Turn a hobby into a small open question. Write a first exchange, let something change between visits and give a returning character an easy way back in.",
+      "sources": [
+        [
+          "Swipey AI",
+          "https://swipey.ai/"
+        ],
+        [
+          "Florida State University, Details and Descriptions",
+          "https://wr.english.fsu.edu/College-Composition/The-Inkwell/Details-and-Descriptions"
+        ],
+        [
+          "Palomar College, Dialogue",
+          "https://pressbooks.palomar.edu/candacerose/chapter/chapter-12-dialogue/"
+        ]
+      ]
+    },
+    {
+      "order": 17,
+      "slug": "swipey-ai-old-friends-newcomer",
+      "title": "Introduce a Newcomer to Two Old Friends in Swipey AI",
+      "readerQuestion": "How can I join a group scene where two characters already know each other without becoming a spectator?",
+      "releaseAt": "2027-02-04T16:20:12.000Z",
+      "notBefore": "2027-02-04T16:20:12.000Z",
+      "language": "en",
+      "approved": true,
+      "status": "editorially-reviewed",
+      "sourcesCheckedAt": "2026-12-30",
+      "reviewedSha256": "3376d844827c1e99d940b2fc0b2f88504ce8d923b79937a5db4258af94ae17fc",
+      "wordCount": 1061,
+      "editorialIntent": "Set up a three-person conversation at a rooftop garden. Use a shared memory to include the newcomer and give all three a reason to speak.",
+      "sources": [
+        [
+          "Swipey AI FAQ, Can I chat with multiple characters at once?",
+          "https://swipey.ai/faq/chat-relationship/can-i-chat-with-multiple-characters-at-once"
+        ],
+        [
+          "The Second City, Unplug Like an Improviser",
+          "https://www.secondcity.com/network/unplug-like-an-improviser"
+        ],
+        [
+          "Palomar College, Dialogue",
+          "https://pressbooks.palomar.edu/candacerose/chapter/chapter-12-dialogue/"
+        ]
+      ]
     }
   ],
   "baselinePhase": 1,

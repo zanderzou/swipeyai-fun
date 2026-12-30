@@ -1,0 +1,41 @@
+{
+  "domain": "swipeyai.fun",
+  "slug": "swipey-ai-profile-second-meeting",
+  "reviewedAt": "2026-12-30T00:57:39.951Z",
+  "releaseAt": "2027-01-28T16:20:12.000Z",
+  "contentSha256": "deb68c26026d47cbfbc0db67f4c958fc58c47f15249dc503fd55c2c4ab4f493a",
+  "bodyWords": 1059,
+  "sources": [
+    {
+      "name": "Swipey AI",
+      "url": "https://swipey.ai/",
+      "checkedAt": "2026-12-30T00:20:40.000Z",
+      "supports": "Public product context. Original profiles and dialogue are writing examples only."
+    },
+    {
+      "name": "Florida State University, Details and Descriptions",
+      "url": "https://wr.english.fsu.edu/College-Composition/The-Inkwell/Details-and-Descriptions",
+      "checkedAt": "2026-12-29T23:50:29.000Z",
+      "supports": "Audience and the relationship between an object's description and its meaning."
+    },
+    {
+      "name": "Palomar College, Dialogue",
+      "url": "https://pressbooks.palomar.edu/candacerose/chapter/chapter-12-dialogue/",
+      "checkedAt": "2026-12-29T23:50:29.000Z",
+      "supports": "Dialogue can reveal character and carry unstated intentions."
+    }
+  ],
+  "editorialReview": {
+    "standard": "portfolio-basic-quality-20261027",
+    "notes": "Fictional profile writing. Swipey homepage establishes companion design context only. No recall, access, platform field or persistence claims.",
+    "wordCount": 1059
+  },
+  "readerTask": "How can I choose a character detail that will still be interesting after the first question has been answered?",
+  "illustration": {
+    "path": "public/assets/editorial-swipey-ai-profile-second-meeting.webp",
+    "sha256": "9017b4a7757db2e08283452f4cb16cbd6449b8b0d3dd7ef208f25673fa008831",
+    "alt": "A collector identifies a mystery stamp. A missing corner suggests a second piece. A visitor returns with a matching scrap.",
+    "originalSha256": "de60774c7cf4c0d89148481f9b08f6d70794e4a9ccdb88d2504d4ab4de401940"
+  },
+  "experienceClaims": "Source-supported informational guide. No account-level testing claim."
+}

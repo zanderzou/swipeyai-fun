@@ -793,6 +793,140 @@
       ],
       "observations": [],
       "certificateDigest": "1e73a6b6b2ee3fc2a23037ec9cf7399c068397697df3fd8131c9fd9b97308801"
+    },
+    "swipey-ai-profile-second-meeting": {
+      "schemaVersion": 1,
+      "domain": "swipeyai.fun",
+      "slug": "swipey-ai-profile-second-meeting",
+      "order": 16,
+      "releaseAt": "2027-01-28T16:20:12.000Z",
+      "activationAt": "2027-01-28T16:20:12.000Z",
+      "contentSha256": "deb68c26026d47cbfbc0db67f4c958fc58c47f15249dc503fd55c2c4ab4f493a",
+      "skill": {
+        "name": "write-tested-seo",
+        "version": "1.5"
+      },
+      "reviewStandard": "portfolio-basic-quality-20261027",
+      "status": "validated",
+      "reviewedAt": "2026-12-30T00:57:39.951Z",
+      "factsCheckedAt": "2026-12-30T00:57:39.951Z",
+      "editorialReview": {
+        "readable": true,
+        "useful": true,
+        "factual": true,
+        "experienceClaims": "none",
+        "note": "Reviewed as a source-supported informational guide."
+      },
+      "officialSources": [
+        {
+          "name": "Swipey AI",
+          "url": "https://swipey.ai/",
+          "checkedAt": "2026-12-30T00:20:40.000Z",
+          "supports": "Public product context. Original profiles and dialogue are writing examples only.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261229-two-guides/swipey-ai-profile-second-meeting.json",
+              "sha256": "d0a6fffffa3cd9335b34cda117dfa5676beaced56cfd403061b1fe34766809af"
+            }
+          ]
+        },
+        {
+          "name": "Florida State University, Details and Descriptions",
+          "url": "https://wr.english.fsu.edu/College-Composition/The-Inkwell/Details-and-Descriptions",
+          "checkedAt": "2026-12-29T23:50:29.000Z",
+          "supports": "Audience and the relationship between an object's description and its meaning.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261229-two-guides/swipey-ai-profile-second-meeting.json",
+              "sha256": "d0a6fffffa3cd9335b34cda117dfa5676beaced56cfd403061b1fe34766809af"
+            }
+          ]
+        },
+        {
+          "name": "Palomar College, Dialogue",
+          "url": "https://pressbooks.palomar.edu/candacerose/chapter/chapter-12-dialogue/",
+          "checkedAt": "2026-12-29T23:50:29.000Z",
+          "supports": "Dialogue can reveal character and carry unstated intentions.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261229-two-guides/swipey-ai-profile-second-meeting.json",
+              "sha256": "d0a6fffffa3cd9335b34cda117dfa5676beaced56cfd403061b1fe34766809af"
+            }
+          ]
+        }
+      ],
+      "observations": [],
+      "certificateDigest": "154aec519a9a65d55e75908db57f6330332d792a4325b761437798f820d26c2d"
+    },
+    "swipey-ai-old-friends-newcomer": {
+      "schemaVersion": 1,
+      "domain": "swipeyai.fun",
+      "slug": "swipey-ai-old-friends-newcomer",
+      "order": 17,
+      "releaseAt": "2027-02-04T16:20:12.000Z",
+      "activationAt": "2027-02-04T16:20:12.000Z",
+      "contentSha256": "3376d844827c1e99d940b2fc0b2f88504ce8d923b79937a5db4258af94ae17fc",
+      "skill": {
+        "name": "write-tested-seo",
+        "version": "1.5"
+      },
+      "reviewStandard": "portfolio-basic-quality-20261027",
+      "status": "validated",
+      "reviewedAt": "2026-12-30T00:57:40.040Z",
+      "factsCheckedAt": "2026-12-30T00:57:40.040Z",
+      "editorialReview": {
+        "readable": true,
+        "useful": true,
+        "factual": true,
+        "experienceClaims": "none",
+        "note": "Reviewed as a source-supported informational guide."
+      },
+      "officialSources": [
+        {
+          "name": "Swipey AI FAQ, Can I chat with multiple characters at once?",
+          "url": "https://swipey.ai/faq/chat-relationship/can-i-chat-with-multiple-characters-at-once",
+          "checkedAt": "2026-12-30T00:49:47.000Z",
+          "supports": "Describes two AI companions in one group conversation, and choosing the location and scenario. No claim of tested behavior.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261229-two-guides/swipey-ai-old-friends-newcomer.json",
+              "sha256": "8311401c37ebe6c1573c0d817393051913361becfd8a54ea7befee49ca401f49"
+            }
+          ]
+        },
+        {
+          "name": "The Second City, Unplug Like an Improviser",
+          "url": "https://www.secondcity.com/network/unplug-like-an-improviser",
+          "checkedAt": "2026-12-29T23:53:31.000Z",
+          "supports": "An improviser can accept the premise of an offer and contribute a detail of their own.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261229-two-guides/swipey-ai-old-friends-newcomer.json",
+              "sha256": "8311401c37ebe6c1573c0d817393051913361becfd8a54ea7befee49ca401f49"
+            }
+          ]
+        },
+        {
+          "name": "Palomar College, Dialogue",
+          "url": "https://pressbooks.palomar.edu/candacerose/chapter/chapter-12-dialogue/",
+          "checkedAt": "2026-12-29T23:50:29.000Z",
+          "supports": "Dialogue can reveal character and carry unstated intentions.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261229-two-guides/swipey-ai-old-friends-newcomer.json",
+              "sha256": "8311401c37ebe6c1573c0d817393051913361becfd8a54ea7befee49ca401f49"
+            }
+          ]
+        }
+      ],
+      "observations": [],
+      "certificateDigest": "ede25052dfc29f3115cea961c05f8cd29a5576cb5fb8aa7e297fc7aac585f6e0"
     }
   },
   "activationReceipts": {
